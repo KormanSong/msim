@@ -1,0 +1,90 @@
+limits:
+  pid:
+    kd:
+      max: 0.1
+      min: 0.0
+    ki:
+      max: 5.0
+      min: 0.0
+    kp:
+      max: 1.0
+      min: 0.0
+  plant:
+    gain:
+      max: 4.4
+      min: 0.4
+    gain_flow_high:
+      max: 100.0
+      min: 0.0
+    gain_flow_low:
+      max: 100.0
+      min: 0.0
+    gain_high:
+      max: 5.0
+      min: 0.0
+    gain_low:
+      max: 5.0
+      min: 0.0
+    tau:
+      max: 0.55
+      min: 0.05
+    theta:
+      max: 1.0
+      min: 0.0
+    theta_flow_high:
+      max: 100.0
+      min: 0.0
+    theta_flow_low:
+      max: 100.0
+      min: 0.0
+    theta_offset_high:
+      max: 1.0
+      min: -1.0
+    theta_offset_low:
+      max: 1.0
+      min: -1.0
+  sensor:
+    noise_std:
+      max: 0.5
+      min: 0.0
+  step:
+    duration:
+      max: 20.0
+      min: 1.0
+    sample_rate_hz:
+      max: 1100.0
+      min: 100.0
+    start:
+      max: 100.0
+      min: 0.0
+    step_time:
+      max: 5.0
+      min: 0.0
+    target:
+      max: 100.0
+      min: 0.0
+pid:
+  kd: 0.02
+  ki: 2.0
+  kp: 0.44
+plant:
+  gain: 2.0
+  gain_flow_high: 98.0
+  gain_flow_low: 0.0
+  gain_high: 2.0
+  gain_low: 1.2
+  tau: 0.1
+  theta: 0.12
+  theta_flow_high: 100.0
+  theta_flow_low: 0.0
+  theta_offset_high: -0.08
+  theta_offset_low: 0.16
+sensor:
+  noise_seed: null
+  noise_std: 0.0
+step:
+  duration: 10.0
+  sample_rate_hz: 240.0
+  start: 0.0
+  step_time: 1.0
+  target: 60.0
